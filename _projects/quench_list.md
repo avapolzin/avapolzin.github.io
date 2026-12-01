@@ -65,6 +65,7 @@ Additional candidates not included here due to large uncertainties/necessary fol
 <!-- - DFUWS 258 ([Forbes et al. 2026](https://arxiv.org/abs/2609.00693)) -- note that neither dwarf reported here is isolated by typical definitions -->
 
 <!-- ELVES-Field ([Carlsten et al. 2026](https://arxiv.org/abs/2602.16778){:target="_blank"}) may be of particular interest as a population-level study, but note that galaxies in this small sample are differentiated between star forming and quenched using an optical and NUV color criterion unlike other similar works and include both field and dwarf group galaxies. -->
+<!-- SF in dwarf centrals vs. satellites (essentially DESI Omand+14): https://arxiv.org/abs/2611.37226 -->
 
 
 <!-- Notes and caveats: -->
