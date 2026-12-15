@@ -15,6 +15,8 @@ My research focus is broadly galaxy evolution and cosmology. I am (a recent) par
 
 I am interested in understanding the processes that impact star formation and the baryon cycle in low-mass, low-metallicity galaxies. I use both observations (of stellar populations and the gas in and around galaxies) and simulations to more holistically study the conditions under which star formation proceeds (or doesn't!) in local dwarf galaxies and galaxies at high redshift. An up-to-date list of quenched, isolated dwarf galaxy candidates and their inferred physical properties is available [here](https://avapolzin.github.io/projects/quench_list/).
 
+Similarly, you can download my Milliquas x _GALEX_ catalog as [.txt](https://github.com/avapolzin/avapolzin.github.io/raw/master/assets/data/milliquas_x_galex.txt.zip) or as [.fits](https://github.com/avapolzin/avapolzin.github.io/raw/master/assets/data/milliquas_x_galex.fits.zip). (If you use these catalogs in a publication or presentation, please include a link to this source.)
+
 Some larger projects in which I'm involved also have their own websites to organize and make accessible results and data products. Those can be found at:
 - QUEST Dwarfs: [questdwarfs.github.io](https://questdwarfs.github.io){:target="_blank"}
 - PANCHO: [pancho-pilot.github.io](https://pancho-pilot.github.io){:target="_blank"}
@@ -101,7 +103,9 @@ Some software comes out of the course of my usual (published) work, too!
 
 ## Publications
 
-Below is a list of publicly available submitted, accepted, and published papers. My CV lists some additional *in preparation* papers, which have not yet been submitted, but for which drafts exist, as well as some submitted papers which are not yet public. These manuscripts may be made available upon reasonable request (as for fellowship, grant, or award evaluation).
+Below is a list of publicly available submitted, accepted, and published papers. My CV lists 
+<!--some additional *in preparation* papers, which have not yet been submitted, but for which drafts exist, as well as -->
+some submitted papers which are not yet public. These manuscripts may be made available upon reasonable request (as for fellowship, grant, or award evaluation).
 
 <!-- _pages/publications.md -->
 <div class="publications">
